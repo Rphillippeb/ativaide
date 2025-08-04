@@ -1,0 +1,151 @@
+/* Paleta de cores: #007bff (azul) e #343a40 (cinza escuro) */
+:root {
+    --azul-principal: #007bff;
+    --preto-fundo: #212529;
+    --cinza-escuro: #343a40;
+    --texto-claro: #f8f9fa;
+}
+
+body {
+    font-family: 'Helvetica', sans-serif;
+    margin: 0;
+    background-color: var(--preto-fundo);
+    color: var(--texto-claro);
+}
+
+/* Utilitários para o estilo */
+.bg-azul {
+    background-color: var(--azul-principal) !important;
+}
+
+.text-azul {
+    color: var(--azul-principal) !important;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.6rem;
+    letter-spacing: 1px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #fff;
+    background-color: #0056b3;
+    border-radius: 5px;
+}
+
+/* Main content */
+.container {
+    background-color: var(--cinza-escuro);
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+
+h1, h2, h3, h4 {
+    color: var(--azul-principal);
+    font-weight: 700;
+}
+
+/* --- NOVO DESIGN DA PÁGINA INICIAL --- */
+
+/* Seção Herói (Lanche Principal) */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 0;
+    text-align: center;
+    border-bottom: 2px solid var(--azul-principal);
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-text .lead {
+    font-size: 1.3rem;
+    color: var(--texto-claro);
+    margin-bottom: 2rem;
+}
+
+.hero-image img {
+    max-width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+}
+
+/* Grade de Destaques */
+.destaques-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.destaque-item {
+    background-color: var(--preto-fundo);
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+}
+
+.destaque-item:hover {
+    transform: translateY(-10px);
+}
+
+.destaque-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.destaque-item h5 {
+    padding: 1rem;
+    margin: 0;
+    color: var(--azul-principal);
+}
+
+
+/* Tabela */
+.table-dark {
+    --bs-table-bg: var(--preto-fundo);
+    --bs-table-color: var(--texto-claro);
+    --bs-table-striped-bg: #2c3034;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Formulário de Pedido */
+.form-check-input:checked {
+    background-color: var(--azul-principal);
+    border-color: var(--azul-principal);
+}
+
+.btn-primary {
+    background-color: var(--azul-principal);
+    border-color: var(--azul-principal);
+    padding: 12px;
+    font-size: 1.2rem;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+#qrcode-container {
+    background-color: #fff; /* Fundo branco para o QR code */
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
